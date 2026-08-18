@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurant & Café</title>
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  <!-- Font Awesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- ==================== NAVIGATION BAR ==================== -->
+  <header class="navbar">
+    <div class="nav-container">
+      <!-- Logo & Restaurant Name -->
+      <a href="#" class="logo">
+        <span class="logo-icon">🇪🇹</span>
+        <span class="logo-text">Habesha <span>Taste</span></span>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-item active">Home</a>
+        <a href="#about" class="nav-item">About</a>
+        <a href="#popular" class="nav-item">Dishes</a>
+        <a href="#cafe" class="nav-item">Café</a>
+        <a href="#menu" class="nav-item">Menu</a>
+        <a href="#gallery" class="nav-item">Gallery</a>
+        <a href="#reservation" class="nav-item">Book Table</a>
+        <a href="#contact" class="nav-item">Contact</a>
+      </nav>
+
+      <!-- Action Controls (Dark Mode Toggle & Hamburger) -->
+      <div class="nav-actions">
+        <button id="themeToggle" class="theme-btn" aria-label="Toggle Dark Mode">
+          <i class="fa-solid me-moon" id="themeIcon"></i>
+        </button>
+        <button class="hamburger" id="hamburgerBtn" aria-label="Toggle Menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section class="hero" id="home">
+    <div class="hero-container">
+      <div class="hero-content">
+        <span class="tagline">Authentic Cultural Cuisine</span>
+        <h1>Welcome to (Name) Hotel, One Bite at a Time 🇪🇹</h1>
+        <p>Authentic Ethiopian flavors, traditional recipes, and a warm Habesha experience in every serving.</p>
+        <div class="hero-btns">
+          <a href="#menu" class="btn btn-primary">View Menu</a>
+          <a href="#reservation" class="btn btn-secondary">Book a Table</a>
+        </div>
+      </div>
+      <div class="hero-image-wrapper">
+        <div class="hero-img-bg"></div>
+        <img src="/imges/Hotel1.jpg" alt="Hotel" class="hero-img">
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== POPULAR DISHES SECTION ==================== -->
+  <section class="popular" id="popular">
+    <div class="section-title">
+      <h2>Our Popular Dishes</h2>
+      <p>Handcrafted traditional meals prepared with authentic Ethiopian spices and love.</p>
+    </div>
+
+    <div class="popular-grid">
+      <!-- Card 1 -->
+      <div class="card animate-on-scroll">
+        <div class="card-img-box">
+          <img src="/imges/pizza.jpg" alt="Doro Wot">
+          <span class="price-tag">250 Birr</span>
+        </div>
+        <div class="card-content">
+          <h3>pizza</h3>
+          <p>Spicy Ethiopian chicken stew slow-cooked with berbere and hard-boiled eggs, served with fresh injera.</p>
+          <a href="#reservation" class="btn btn-sm">Order Now</a>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="card animate-on-scroll">
+        <div class="card-img-box">
+          <img src="/imges/stake.jpg" alt="Tibs">
+          <span class="price-tag">119.50 Birr</span>
+        </div>
+        <div class="card-content">
+          <h3>Stake</h3>
+          <p>Tender pieces of sautéed beef cooked with onions, garlic, rosemary, and jalapeno peppers.</p>
+          <a href="#reservation" class="btn btn-sm">Order Now</a>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="card animate-on-scroll">
+        <div class="card-img-box">
+          <img src="/imges/chips.jpg" alt="Kitfo">
+          <span class="price-tag">220.00 Birr</span>
+        </div>
+        <div class="card-content">
+          <h3>french fries</h3>
+          <p>(detail about food is it is nessary)</p>
+          <a href="#reservation" class="btn btn-sm">Order Now</a>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="card animate-on-scroll">
+        <div class="card-img-box">
+          <img src="/imges/shiro.jpg" alt="Shiro Wot">
+          <span class="price-tag">214.99 birr</span>
+        </div>
+        <div class="card-content">
+          <h3>Shiro Wot</h3>
+          <p>Delicious slow-simmered chickpea flour stew enriched with garlic, ginger, and aromatic spices.</p>
+          <a href="#reservation" class="btn btn-sm">Order Now</a>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="card animate-on-scroll">
+        <div class="card-img-box">
+          <img src="/imges/firfir.jpg" alt="Firfir">
+          <span class="price-tag">150.50 Birr</span>
+        </div>
+        <div class="card-content">
+          <h3>Firfir</h3>
+          <p>Shredded injera soaked in rich, spicy berbere sauce, sautéed with onions and traditional herbs.</p>
+          <a href="#reservation" class="btn btn-sm">Order Now</a>
+        </div>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="card animate-on-scroll">
+        <div class="card-img-box">
+          <img src="/imges/vigitable.jpg" alt="Vegetarian Combo">
+          <span class="price-tag">121.00 Birr</span>
+        </div>
+        <div class="card-content">
+          <h3>Vegetarian Combo</h3>
+          <p>A colourful sampling of lentils, yellow split peas, collard greens, cabbage, and beetroot stew.</p>
+          <a href="#reservation" class="btn btn-sm">Order Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ABOUT US SECTION ==================== -->
+  <section class="about" id="about">
+    <div class="about-container">
+      <div class="about-image animate-on-scroll">
+        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?q=80&w=800&auto=format&fit=crop" alt="Inside Habesha Taste Restaurant">
+      </div>
+      <div class="about-content animate-on-scroll">
+        <span class="tagline">Our Heritage</span>
+        <h2>A Taste of Home 🇪🇹</h2>
+        <p>Habesha Taste was founded to bring the genuine warmth, vibrant aromas, and rich cultural traditions of Ethiopia straight to your dining table. We combine time-tested family recipes with premium fresh ingredients to deliver an authentic Habesha experience.</p>
+        <p>Whether you are gathering with family for a communal feast on soft injera or sharing a quiet moment over traditional coffee, we welcome you as family.</p>
+        
+        <!-- Live Counting Statistics -->
+        <div class="stats-grid" id="statsSection">
+          <div class="stat-box">
+            <h3 class="stat-number" data-target="10">0</h3>
+            <span>+ Years Experience</span>
+          </div>
+          <div class="stat-box">
+            <h3 class="stat-number" data-target="50">0</h3>
+            <span>+ Traditional Dishes</span>
+          </div>
+          <div class="stat-box">
+            <h3 class="stat-number" data-target="10000">0</h3>
+            <span>+ Happy Customers</span>
+          </div>
+          <div class="stat-box">
+            <h3>4.9 ⭐</h3>
+            <span>Average Rating</span>
+          </div>
+        </div>
+
+        <a href="#contact" class="btn btn-primary">Learn More</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==================== FULL MENU SECTION (FILTERABLE) ==================== -->
+  <section class="menu" id="menu">
+    <div class="section-title">
+      <h2>Our Full Menu</h2>
+      <p>Select a category to filter our authentic culinary offerings.</p>
+    </div>
+
+    <!-- Menu Category Filter Buttons -->
+    <div class="filter-buttons">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="breakfast">Breakfast</button>
+      <button class="filter-btn" data-filter="mains">Main Dishes</button>
+      <button class="filter-btn" data-filter="vegetarian">Snacks & cakes</button>
+      <button class="filter-btn" data-filter="drinks"> Drinks</button>
+    </div>
+
+    <!-- Filterable Menu Items Grid -->
+    <div class="menu-grid">
+      <!-- Item 1 -->
+      <div class="menu-item mains animate-on-scroll">
+        <img src="https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?q=80&w=400&auto=format&fit=crop" alt="Doro Wot">
+        <div class="menu-item-info">
+          <div class="menu-item-header">
+            <h4>ITEM 001</h4>
+            <span class="menu-price">$18.99</span>
+          </div>
+          <p>Slow-cooked chicken stew in spicy berbere sauce with hard-boiled eggs.</p>
+        </div>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="menu-item mains animate-on-scroll">
+        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=400&auto=format&fit=crop" alt="Sizzling Beef Tibs">
+        <div class="menu-item-info">
+          <div class="menu-item-header">
+            <h4>Sizzling Beef Tibs</h4>
+            <span class="menu-price">$19.50</span>
+          </div>
+          <p>Pan-fried marinated beef strips with rosemary, onions, and jalapeños.</p>
+        </div>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="menu-item breakfast animate-on-scroll">
+        <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?q=80&w=400&auto=format&fit=crop" alt="Chechebsa">
+        <div class="menu-item-info">
+          <div class="menu-item-header">
+            <h4>Chechebsa (Kita Firfir)</h4>
+            <span class="menu-price">$12.99</span>
+          </div>
+          <p>Shredded flatbread fried with clarified butter (niter kibbeh) and spicy berbere.</p>
+        </div>
+      </div>
+     <!-- Item 3 -->
+      <div class="menu-item breakfast animate-on-scroll">
+        <img src="/imges/pizza.jpg" alt="Chechebsa">
+        <div class="menu-item-info">
+          <div class="menu-item-header">
+            <h4>try</h4>
+            <span class="menu-price">$12.99</span>
+          </div>
+          <p>Shredded flatbread fried with clarified butter (niter kibbeh) and spicy berbere.</p>
+        </div>
+      </div>
+      <!--===========================SNACKS START==========================-->
+      <!-- Snacks Item 1 -->
+      <div class="menu-item vegetarian animate-on-scroll">
+        <img src="/imges/snacks.jpg" alt="Snacks">
+        <div class="menu-item-info">
+          <div class="menu-item-header">
+            <h4>Item 1</h4>
+            <span class="menu-price">$14.99</span>
+          </div>
+          <p>Seasoned chickpea stew served bubbling hot in a clay pot with injera.</p>
+        </div>
+      </div>
+      <!-- Snack Item 2 -->
+      <div class="menu-item vegetarian animate-on-scroll">
+        <img src="/imges/cake1.jpg" alt="Bey aynet">
+        <div class="menu-item-info">
+          <div class="menu-item-header">
+            <h4>virity (beye aynet)</h4>
+            <span class="menu-price">130.99 Birr</span>
+          </div>
+          <p>Red lentils simmered in a rich garlic, ginger, and berbere sauce.</p>
+        </div>
+      </div>
+      <!-- Snack Item 3 -->
+      <div class="menu-item vegetarian animate-on-scroll">
+        <img src="/imges//chips.jpg" alt="Bey aynet">
+        <div class="menu-item-info">
+          <div class="menu-item-header">
+            <h4>item 3</h4>
+            <span class="menu-price">100. Birr</span>
+          </div>
+          <p></p>
+        </div>
+      </div>
+            <!-- Snack Item 4 -->
+      <div class="menu-item vegetarian animate-on-scroll">
+        <img src="/imges/cacke2.jpg" alt="Bey aynet">
+        <div class="menu-item-info">
+          <div class="menu-item-header">
+            <h4>Item 4</h4>
+            <span class="menu-price">100. Birr</span>
+          </div>
+          <p></p>
+        </div>
+      </div>
+      <!-- Snack Item 5 -->
+      <div class="menu-item vegetarian animate-on-scroll">
+        <img src="/imges/snacks.jpg" alt="Bey aynet">
+        <div class="menu-item-info">
+          <div class="menu-item-header">
+            <h4>item 5</h4>
+            <span class="menu-price">130.99 Birr</span>
+          </div>
+          <p>Red lentils simmered in a rich garlic, ginger, and berbere sauce.</p>
+        </div>
+      </div>
+      <!--  Snack Item 6 -->
+      <div class="menu-item vegetarian animate-on-scroll">
+        <img src="/imges/CAKE.jpg" alt="Bey aynet">
+        <div class="menu-item-info">
+          <div class="menu-item-header">
+            <h4>item 6</h4>
+            <span class="menu-price">130.99 Birr</span>
+          </div>
+          <p>Red lentils simmered in a rich garlic, ginger, and berbere sauce.</p>
+        </div>
+      </div>
+      <!--  sanck Item 7 -->
+      <div class="menu-item vegetarian animate-on-scroll">
+        <img src="/imges/f3.jpg" alt="Bey aynet">
+        <div class="menu-item-info">
+          <div class="menu-item-header">
+            <h4>vitem 7</h4>
+            <span class="menu-price">130.99 Birr</span>
+          </div>
+          <p>Red lentils simmered in a rich garlic, ginger, and berbere sauce.</p>
+        </div>
+      </div>
+      
+      <!--===========================Snack item END==========================-->
+<!--===========================DRINK START==========================-->
+      <!-- Drink Item 1 -->
+      <div class="menu-item drinks animate-on-scroll">
+        <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?q=80&w=400&auto=format&fit=crop" alt="Jebena Coffee">
+        <div class="menu-item-info">
+          <div class="menu-item-header">
+            <h4>Traditional Jebena Coffee</h4>
+            <span class="menu-price">10 Birr</span>
+          </div>
+          <p>Freshly brewed coffee served directly from a traditional clay pot (Jebena).</p>
+        </div>
+      </div>
+      <!-- Drink Item 2 -->
+      <div class="menu-item drinks animate-on-scroll">
+        <img src="/imges/orange-juice.jpg" alt="Jebena Coffee">
+        <div class="menu-item-info">
+          <div class="menu-item-header">
+            <h4>Item 2</h4>
+            <span class="menu-price">10 Birr</span>
+          </div>
+          <p>Freshly brewed coffee served directly from a traditional clay pot (Jebena).</p>
+        </div>
+      </div>
+      <!-- Drink Item 3 -->
+      <div class="menu-item drinks animate-on-scroll">
+        <img src="/imges/mango.jpg" alt="Jebena Coffee">
+        <div class="menu-item-info">
+          <div class="menu-item-header">
+            <h4>Item 3</h4>
+            <span class="menu-price">10 Birr</span>
+          </div>
+          <p>Freshly brewed coffee served directly from a traditional clay pot (Jebena).</p>
+        </div>
+      </div>
+      
+<!-- Drink Item 4 -->
+      <div class="menu-item drinks animate-on-scroll">
+        <img src="/imges/jusice.jpg" alt="Jebena Coffee">
+        <div class="menu-item-info">
+          <div class="menu-item-header">
+            <h4>Item 4</h4>
+            <span class="menu-price">10 Birr</span>
+          </div>
+          <p>Freshly brewed coffee served directly from a traditional clay pot (Jebena).</p>
+        </div>
+      </div>
+<!-- Drink Item 5 -->
+      <div class="menu-item drinks animate-on-scroll">
+        <img src="/imges/strowbery-jusice.jpg" alt="Jebena Coffee">
+        <div class="menu-item-info">
+          <div class="menu-item-header">
+            <h4>Item 5</h4>
+            <span class="menu-price">10 Birr</span>
+          </div>
+          <p>Freshly brewed coffee served directly from a traditional clay pot (Jebena).</p>
+        </div>
+      </div>
+<!-- Drink Item 6 -->
+      <div class="menu-item drinks animate-on-scroll">
+        <img src="/imges/coca.jpg" alt="Coca">
+        <div class="menu-item-info">
+          <div class="menu-item-header">
+            <h4>Item 6</h4>
+            <span class="menu-price">10 Birr</span>
+          </div>
+          <p>Freshly brewed coffee served directly from a traditional clay pot (Jebena).</p>
+        </div>
+      </div>
+
+        <!--===========================DRINK END==========================-->
+    </div> 
+  </section>
+
+  <!-- ==================== FOOD GALLERY SECTION ==================== -->
+  <section class="gallery" id="gallery">
+    <div class="section-title">
+      <h2>Visual Gallery</h2>
+      <p>Immerse yourself in our restaurant's cozy ambiance and delicious dishes.</p>
+    </div>
+
+    <div class="gallery-grid">
+      <div class="gallery-item animate-on-scroll">
+        <img src="https://images.unsplash.com/photo-1541518763669-27fef04b14e8?q=80&w=600&auto=format&fit=crop" alt="Habesha Feast Platter">
+        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+      </div>
+      <div class="gallery-item animate-on-scroll">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=600&auto=format&fit=crop" alt="Restaurant Atmosphere">
+        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+      </div>
+      <div class="gallery-item animate-on-scroll">
+        <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?q=80&w=600&auto=format&fit=crop" alt="Jebena Coffee Ceremony">
+        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+      </div>
+      <div class="gallery-item animate-on-scroll">
+        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?q=80&w=600&auto=format&fit=crop" alt="Dining Table Setup">
+        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+      </div>
+      <div class="gallery-item animate-on-scroll">
+        <img src="https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?q=80&w=600&auto=format&fit=crop" alt="Fresh Injera & Stews">
+        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+      </div>
+      <div class="gallery-item animate-on-scroll">
+        <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?q=80&w=600&auto=format&fit=crop" alt="Veggie Platter">
+        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+      </div>
+    </div>
+
+    <!-- Simple JavaScript Lightbox Container -->
+    <div class="lightbox" id="lightbox">
+      <span class="lightbox-close" id="lightboxClose">&times;</span>
+      <img class="lightbox-img" id="lightboxImg" src="" alt="Enlarged gallery view">
+    </div>
+  </section>
+
+  <!-- ==================== CUSTOMER REVIEWS ==================== -->
+  <section class="reviews">
+    <div class="section-title">
+      <h2>Customer Reviews</h2>
+      <p>Read what our guests say about their dining experiences with us.</p>
+    </div>
+
+    <div class="slider-container animate-on-scroll">
+      <div class="slider" id="reviewSlider">
+        <!-- Slide 1 -->
+        <div class="review-slide active">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p class="review-text">"The best Ethiopian food I've ever tasted outside Addis Ababa! The Doro Wot is wonderfully spiced and the injera was warm and fresh."</p>
+          <div class="client-info">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=150&auto=format&fit=crop" alt="Customer Sara T.">
+            <div>
+              <h4>Sara Tadesse</h4>
+              <span>Food Critic</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="review-slide">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p class="review-text">"Amazing atmosphere and incredible coffee ceremony! Taking time to relax over a Macchiato here feels like stepping home."</p>
+          <div class="client-info">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=150&auto=format&fit=crop" alt="Customer Michael B.">
+            <div>
+              <h4>Michael Brown</h4>
+              <span>Regular Guest</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="review-slide">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p class="review-text">"The Vegetarian combo is an absolute masterpiece! Rich flavours, generous portions, and extraordinarily welcoming staff."</p>
+          <div class="client-info">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=150&auto=format&fit=crop" alt="Customer Elena R.">
+            <div>
+              <h4>Elena Rostova</h4>
+              <span>Tourist</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slider Controls -->
+      <div class="slider-controls">
+        <button id="prevBtn" class="control-btn" aria-label="Previous Review"><i class="fa-solid fa-arrow-left"></i> Previous</button>
+        <button id="nextBtn" class="control-btn" aria-label="Next Review">Next <i class="fa-solid fa-arrow-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== RESERVATION SECTION ==================== -->
+  <section class="reservation" id="reservation">
+    <div class="reservation-container animate-on-scroll">
+      <div class="section-title">
+        <h2>Reserve A Table</h2>
+        <p>Book your dining experience in advance and let us prepare a memorable meal for you.</p>
+      </div>
+
+      <!-- JS Validated Form -->
+      <form class="reservation-form" id="bookingForm" novalidate>
+        <div class="form-group">
+          <input type="text" id="resName" placeholder="Your Name" required>
+          <small class="error-msg" id="nameError">Please enter your name</small>
+        </div>
+
+        <div class="form-group">
+          <input type="email" id="resEmail" placeholder="Your Email Address" required>
+          <small class="error-msg" id="emailError">Please enter a valid email address</small>
+        </div>
+
+        <div class="form-group">
+          <input type="tel" id="resPhone" placeholder="Phone Number" required>
+          <small class="error-msg" id="phoneError">Please enter your phone number</small>
+        </div>
+
+        <div class="form-group">
+          <input type="date" id="resDate" required>
+          <small class="error-msg" id="dateError">Please choose a date</small>
+        </div>
+
+        <div class="form-group">
+          <input type="time" id="resTime" required>
+          <small class="error-msg" id="timeError">Please select a time</small>
+        </div>
+
+        <div class="form-group">
+          <select id="resGuests" required>
+            <option value="" disabled selected>Number of Guests</option>
+            <option value="1">1 Person</option>
+            <option value="2">2 People</option>
+            <option value="4">4 People</option>
+            <option value="6">6+ Large Group</option>
+          </select>
+          <small class="error-msg" id="guestsError">Please select guest count</small>
+        </div>
+
+        <div class="form-group full-width">
+          <textarea id="resMessage" rows="4" placeholder="Special Requests or Dietary Requirements (Optional)"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary full-width">Reserve a Table</button>
+      </form>
+
+      <!-- Alert Notification Popup for Form -->
+      <div class="form-alert" id="formAlert"></div>
+    </div>
+  </section>
+
+  <!-- ==================== CONTACT SECTION ==================== -->
+  <section class="contact" id="contact">
+    <div class="contact-container">
+      <div class="contact-info animate-on-scroll">
+        <span class="tagline">Find Us</span>
+        <h2>Get In Touch</h2>
+        <p>We are conveniently located in the vibrant heart of the city. Stop by or drop us a line!</p>
+
+        <div class="info-item">
+          <i class="fa-solid fa-location-dot"></i>
+          <div>
+            <h4>Address</h4>
+            <p>Dessie Bunbuha, Ethiopia</p>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <i class="fa-solid fa-phone"></i>
+          <div>
+            <h4>Phone</h4>
+            <p>+251 968 366 576</p>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <i class="fa-solid fa-envelope"></i>
+          <div>
+            <h4>Email</h4>
+            <p>hello@habeshataste.com</p>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <i class="fa-solid fa-clock"></i>
+          <div>
+            <h4>Opening Hours</h4>
+            <p>Monday – Sunday: 12:00 AM – 12:00 PM</p>
+          </div>
+        </div>
+
+        <!-- Social Media Links -->
+        <div class="social-links">
+          <a href="#" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fa-brands fa-x"></i></a>
+          <a href="#" aria-label="Youtube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <!-- Simple Map Placeholder Box -->
+      <div class="contact-map animate-on-scroll">
+        <div class="map-placeholder">
+          <a href="https://maps.app.goo.gl/iNeuY6g5yqnnE1gU8"><i class="fa-solid fa-map-location-dot"></i></a>
+          <h3>Interactive Map</h3>
+          <p>Dessie, Ethiopia</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-col">
+        <a href="#" class="logo">
+          <span class="logo-icon">🇪🇹</span>
+          <span class="logo-text">Habesha <span>Taste</span></span>
+        </a>
+        <p>Authentic Ethiopian Restaurant & Café serving tradition, community, and unforgettable spices every single day.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#popular">Popular Dishes</a></li>
+          <li><a href="#menu">Full Menu</a></li>
+          <li><a href="#reservation">Book Table</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Café Hours</h4>
+        <p><strong>Mon - Fri:</strong> 9:00 AM - 10:00 PM</p>
+        <p><strong>Sat - Sun:</strong> 8:30 AM - 11:00 PM</p>
+        <p><strong>Coffee Ceremony:</strong> 2:00 PM Daily</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Designed & Developed By Tilahun (Abilo). All Rights Reserved. <a href="">Contact Me</a></p>
+    </div>
+  </footer>
+
+  <!-- ==================== BACK TO TOP BUTTON ==================== -->
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Main JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>
